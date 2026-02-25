@@ -1,0 +1,9 @@
+# Security and Credentials
+mcp_config.json
+*.env
+.env.*
+
+# AI artifacts and brains
+brain/
+conversations/
+scratch/
