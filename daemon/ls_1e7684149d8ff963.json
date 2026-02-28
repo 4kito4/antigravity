@@ -1,0 +1,8 @@
+{
+  "pid": 169752,
+  "httpsPort": 55320,
+  "httpPort": 55321,
+  "lspPort": 55324,
+  "lsVersion": "1.19.4",
+  "csrfToken": "7e5a30af-2edd-4dfd-a2ae-cd16883f8998"
+}

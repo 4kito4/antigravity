@@ -1,0 +1,8 @@
+…[init]
+	defaultBranch = main
+[user]
+	name = Akitoshi Hasegawa
+	email = hasegawa.akitoshi.0528@gmail.com
+[core]
+	editor = code --wait
+…2!file:///c:/Users/haseg/.gitconfig

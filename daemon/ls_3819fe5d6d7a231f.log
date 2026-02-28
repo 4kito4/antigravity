@@ -1,0 +1,90 @@
+I0226 12:51:04.692836 150816 server.go:1130] Starting language server process with pid 150816
+I0226 12:51:04.798726 150816 server.go:265] Setting GOMAXPROCS to 4
+I0226 12:51:06.786676 150816 server.go:453] Language server will attempt to listen on host 127.0.0.1
+I0226 12:51:06.789554 150816 server.go:468] Language server listening on random port at 59316 for HTTPS
+I0226 12:51:06.789554 150816 server.go:475] Language server listening on random port at 59317 for HTTP
+I0226 12:51:07.485713 150816 reconnectable_client.go:151] Connecting to extension server at port 62987
+I0226 12:51:07.486784 150816 server.go:442] Created reconnectable extension server client at port 62987
+I0226 12:51:07.502916 150816 server.go:584] Using ApiServerClientV2
+W0226 12:51:07.524038 150816 launchmanager.go:78] Entering local chrome mode! This is WRONG unless you are running tests or in eval mode on Linux.
+I0226 12:51:07.622300 150816 server.go:1564] Wrote discovery file: C:\Users\haseg\.gemini\antigravity\daemon\ls_3819fe5d6d7a231f.json
+I0226 12:51:07.622300 150816 server.go:1488] initialized server successfully in 2.8235739s
+2026/02/26 12:51:09 http: TLS handshake error from 127.0.0.1:59417: read tcp 127.0.0.1:59316->127.0.0.1:59417: wsarecv: An established connection was aborted by the software in your host machine.
+2026/02/26 12:51:09 http: TLS handshake error from 127.0.0.1:59208: read tcp 127.0.0.1:59316->127.0.0.1:59208: wsarecv: An established connection was aborted by the software in your host machine.
+E0226 12:51:09.660896 150816 interceptor.go:74] /exa.language_server_pb.LanguageServerService/RefreshMcpServers (unknown): loading already in progress
+2026/02/26 12:51:09 http: TLS handshake error from 127.0.0.1:64692: read tcp 127.0.0.1:59316->127.0.0.1:64692: wsarecv: An established connection was aborted by the software in your host machine.
+2026/02/26 12:51:09 http: TLS handshake error from 127.0.0.1:51840: read tcp 127.0.0.1:59316->127.0.0.1:51840: wsarecv: An established connection was aborted by the software in your host machine.
+I0226 12:51:12.322650 150816 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0226 12:51:15.046021 150816 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0226 12:51:23.666628 150816 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0226 12:51:25.226381 150816 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0226 12:51:26.473140 150816 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0226 12:59:01.601906 150816 client.go:416] UnifiedStateSyncClient disconnected.
+E0227 15:06:05.625356 150816 server.go:550] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.625356 150816 client.go:167] failed to set auth token
+I0227 15:06:05.639186 150816 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+W0227 15:06:05.639706 150816 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.639706 150816 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.643472 150816 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.645769 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.655797 150816 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.661186 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.676031 150816 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.681181 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:06:05.680087 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 15:06:07.011698      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 15:06:07.189202 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 15:06:12.041934      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 15:06:12.197091 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 15:06:17.079779      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 15:06:17.208487 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 15:06:22.123756      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 15:06:22.209414 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E0227 15:06:27.605317 150816 client.go:55] Clearcut responded with HTTP code401
+E0227 21:35:46.031544 150816 server.go:550] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.031544 150816 client.go:167] failed to set auth token
+I0227 21:35:46.032081 150816 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+W0227 21:35:46.033579 150816 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.033579 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.034111 150816 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.034111 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.034111 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.034111 150816 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.034111 150816 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.034111 150816 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:46.034111 150816 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:35:49.585886      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:35:49.585886 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:35:54.627242      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:35:54.627242 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E0227 21:35:59.634860 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:35:59.634860      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:04.638982 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:04.659406      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:09.651823 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:09.660179      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:14.658394 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:14.667198      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+ERROR: logging before google.Init: E0227 21:36:19.676691      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:19.676691 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E0227 21:36:24.682635 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:24.700341      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:29.692708 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:29.724085      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:34.769356 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:35.110281      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:39.786128 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:40.110996      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:44.793753 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:45.111612      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:49.800963 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:50.153016      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:38:18.949050 150816 client.go:55] Post "https://play.googleapis.com/log": dial tcp 216.239.32.223:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+ERROR: logging before google.Init: E0227 21:38:19.285087      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp 216.239.32.223:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.]
+E0227 21:39:07.936751 150816 client.go:55] Post "https://play.googleapis.com/log": unexpected EOF
+ERROR: logging before google.Init: E0227 21:39:08.362843      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": read tcp 10.128.3.202:56567->216.239.38.223:443: wsarecv: An existing connection was forcibly closed by the remote host.]
+E0227 21:39:30.897598 150816 client.go:55] Post "https://play.googleapis.com/log": unexpected EOF
+ERROR: logging before google.Init: E0227 21:39:30.915610      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": unexpected EOF]
+ERROR: logging before google.Init: E0227 21:39:57.523173      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": unexpected EOF]
+E0227 21:39:57.540306 150816 client.go:55] Clearcut responded with HTTP code401
+I0227 21:40:28.778513 150816 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4

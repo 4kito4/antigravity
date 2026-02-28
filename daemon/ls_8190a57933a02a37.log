@@ -1,0 +1,1083 @@
+I0227 00:22:40.653526 120472 server.go:1130] Starting language server process with pid 120472
+I0227 00:22:40.851623 120472 server.go:265] Setting GOMAXPROCS to 4
+I0227 00:22:41.365420 120472 server.go:453] Language server will attempt to listen on host 127.0.0.1
+I0227 00:22:41.367503 120472 server.go:468] Language server listening on random port at 55594 for HTTPS
+I0227 00:22:41.368031 120472 server.go:475] Language server listening on random port at 55595 for HTTP
+I0227 00:22:41.679582 120472 reconnectable_client.go:151] Connecting to extension server at port 55588
+I0227 00:22:41.680086 120472 server.go:442] Created reconnectable extension server client at port 55588
+I0227 00:22:41.683220 120472 server.go:584] Using ApiServerClientV2
+W0227 00:22:41.685276 120472 launchmanager.go:78] Entering local chrome mode! This is WRONG unless you are running tests or in eval mode on Linux.
+I0227 00:22:41.692745 120472 server.go:1564] Wrote discovery file: C:\Users\haseg\.gemini\antigravity\daemon\ls_8190a57933a02a37.json
+I0227 00:22:41.692745 120472 server.go:1488] initialized server successfully in 841.1227ms
+E0227 00:22:42.650720 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/RefreshMcpServers (unknown): loading already in progress
+I0227 00:22:43.623806 120472 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0227 00:22:45.412122 120472 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0227 00:22:54.583012 120472 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0227 00:22:55.980245 120472 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0227 00:22:57.107572 120472 client.go:56] CEL: Sending error - type=MCP_SERVER_INIT_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+2026/02/27 07:50:40 http: TLS handshake error from 127.0.0.1:61865: EOF
+W0227 12:16:05.052497 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:05.573586 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": read tcp [240f:98:178f:1:9561:1dfd:9abf:efd7]:58300->[2404:6800:4004:80e::200a]:443: wsarecv: An existing connection was forcibly closed by the remote host.
+W0227 12:16:06.725684 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Cache(fetchAdminControls): Singleflight refresh failed: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Failed to refresh cache in background: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.726702 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.727702 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.727702 120472 log_context.go:115] Failed to refresh cache in background: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.727702 120472 log_context.go:115] Failed to refresh cache in background: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 12:16:06.727702 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:05:52.085534 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0227 15:05:52.086533 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/GetUserStatus (unknown): Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 15:32:59.647023 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:32:59.647023 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:32:59.647023 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:32:59.647023 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:32:59.647023 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:32:59.647023 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:32:59.647023 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:32:59.663682 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": dial tcp: lookup www.googleapis.com: no such host
+W0227 15:32:59.663682 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": dial tcp: lookup www.googleapis.com: no such host
+W0227 15:33:00.889231 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:33:00.889231 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:33:00.896434 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W0227 15:33:00.896434 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+2026/02/27 15:43:21 http: TLS handshake error from 127.0.0.1:60194: read tcp 127.0.0.1:55594->127.0.0.1:60194: wsarecv: An established connection was aborted by the software in your host machine.
+2026/02/27 15:43:22 http: TLS handshake error from 127.0.0.1:61350: read tcp 127.0.0.1:55594->127.0.0.1:61350: wsarecv: An established connection was aborted by the software in your host machine.
+2026/02/27 15:55:34 http: TLS handshake error from 127.0.0.1:53281: read tcp 127.0.0.1:55594->127.0.0.1:53281: wsarecv: An established connection was aborted by the software in your host machine.
+2026/02/27 15:55:34 http: TLS handshake error from 127.0.0.1:55430: read tcp 127.0.0.1:55594->127.0.0.1:55430: wsarecv: An established connection was aborted by the software in your host machine.
+E0227 16:05:31.954744 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:05:31.954744 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:05:46.735672 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:06:46.783838 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:07:46.729347 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:08:46.778435 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:09:46.756343 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:10:46.782873 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:11:46.770042 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:12:46.828981 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:13:46.786857 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:14:46.779371 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:15:46.796879 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:16:46.812055 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:17:46.788166 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:18:46.822383 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:19:46.832870 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:20:46.839656 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:21:46.850892 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:22:46.858400 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:23:46.864936 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:24:46.883912 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:25:46.888671 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:26:46.901595 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:27:46.913705 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:28:46.919258 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:29:46.928901 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:30:46.972997 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:31:46.955267 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:32:46.961384 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:33:46.976870 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 16:34:46.999147 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0227 17:08:31.366011 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0227 17:08:31.366523 120472 server.go:550] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 client.go:167] failed to set auth token
+I0227 17:08:31.366523 120472 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+W0227 17:08:31.366523 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.366523 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.367537 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.367537 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.367537 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:31.367537 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0227 17:08:31.380046 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0227 17:08:33.036060 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:33.036060 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:33.036060 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 17:08:33.036060 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0227 17:08:36.336702 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 17:08:36.336702      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:35:45.644453 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:35:45.655653 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:35:45.656670      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W0227 21:35:45.660243 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660243 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660243 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660243 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660243 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660243 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660778 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660778 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:45.660778 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:47.150546 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:47.150546 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:47.150546 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:35:47.150546 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0227 21:35:50.674323 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:35:50.674849      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:35:55.695856 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:35:55.695856      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:00.700182 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:00.700182      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+ERROR: logging before google.Init: E0227 21:36:05.704808      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:05.705332 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E0227 21:36:10.708725 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:10.708725      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+ERROR: logging before google.Init: E0227 21:36:15.714066      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:15.714066 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:20.724067      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:20.724067 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:25.731176      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:25.731176 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:30.736833      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:30.737363 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:35.744991      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:35.744991 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:40.751061      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:40.751061 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W0227 21:36:44.560994 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.560994 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.561516 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.561516 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.561516 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.561516 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.561516 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.561516 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.561516 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0227 21:36:44.567271 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0227 21:36:44.574886 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.574886 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.574886 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 21:36:44.574886 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:45.758219      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:45.758219 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+ERROR: logging before google.Init: E0227 21:36:50.765057      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E0227 21:36:50.765057 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E0227 21:37:44.585686 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0227 21:38:05.653048 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.653784 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.653784 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.653784 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.664314 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.664996 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.664996 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.664996 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.664996 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+W0227 21:38:05.664996 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp 172.217.221.95:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+ERROR: logging before google.Init: E0227 21:38:19.911459      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp 216.239.32.223:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.]
+E0227 21:38:19.911459 120472 client.go:55] Post "https://play.googleapis.com/log": dial tcp 216.239.32.223:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+E0227 21:38:44.647742 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:39:10.649368 120472 client.go:55] Post "https://play.googleapis.com/log": unexpected EOF
+ERROR: logging before google.Init: E0227 21:39:10.963426      87 g3syslog.go:23] [Post "https://play.googleapis.com/log": unexpected EOF]
+W0227 21:39:18.297451 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": EOF
+W0227 21:39:18.297451 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": EOF
+W0227 21:39:18.297451 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": EOF
+W0227 21:39:18.374167 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": EOF
+W0227 21:39:18.374167 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": EOF
+W0227 21:39:18.379980 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": EOF
+W0227 21:39:18.379980 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": EOF
+W0227 21:39:18.379980 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": EOF
+W0227 21:39:19.095174 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": EOF
+W0227 21:39:19.095174 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": EOF
+E0227 21:39:21.784959 120472 client.go:55] Clearcut responded with HTTP code401
+E0227 21:39:44.590830 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:40:44.629994 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:41:44.595593 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:42:03.635542 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:42:03.635542 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:42:20.933068 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:42:20.933068 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:42:44.612907 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:43:44.606741 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:44:44.634324 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:45:44.636114 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:46:44.640961 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:47:44.653922 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:48:44.666836 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:49:44.659627 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:50:44.676239 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:51:44.681562 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:52:44.675815 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:53:44.688800 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:54:44.700308 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:55:44.710886 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:56:44.747655 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:57:44.734347 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:58:44.741325 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 21:59:44.747869 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:00:44.753658 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:01:44.760262 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:02:44.774248 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:03:44.790149 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:04:44.793908 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:05:44.791438 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:06:44.797534 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:07:44.798371 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:08:44.816370 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:09:44.813319 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:10:44.817119 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:11:44.831778 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:12:44.839658 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:13:44.841317 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:14:44.846071 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:15:44.852710 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:16:44.858520 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0227 22:17:08.602797 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": EOF
+W0227 22:17:08.602797 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": EOF
+E0227 22:17:44.862633 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:18:44.873273 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:19:44.873155 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:20:44.890034 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:21:44.899366 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:22:44.908109 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:23:44.912116 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:24:44.921027 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0227 22:25:44.922173 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0227 22:45:17.419238 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419238 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419238 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419790 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419790 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419790 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419790 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419790 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.419790 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0227 22:45:17.446472 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0227 22:45:17.562179 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.562179 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.562179 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0227 22:45:17.562688 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E0228 00:00:32.016528 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+W0228 00:00:32.074947 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.074947 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.074947 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.075947 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.075947 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.075947 120472 log_context.go:115] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.075947 120472 log_context.go:115] Failed to refresh cache in background: Get "https://www.googleapis.com/oauth2/v2/userinfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.075947 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:32.075947 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+2026/02/28 00:00:36 http: TLS handshake error from 127.0.0.1:53223: remote error: tls: unknown certificate
+W0228 00:00:37.907834 120472 log_context.go:115] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:37.907834 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:37.939892 120472 log_context.go:115] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W0228 00:00:37.939892 120472 log_context.go:115] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+2026/02/28 00:00:38 http: TLS handshake error from 127.0.0.1:64161: read tcp 127.0.0.1:55594->127.0.0.1:64161: wsarecv: An established connection was aborted by the software in your host machine.
+E0228 00:01:31.745946 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:02:31.766242 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:03:31.775639 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:04:31.779632 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:09:22.399968 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+2026/02/28 00:09:25 http: TLS handshake error from 127.0.0.1:53758: read tcp 127.0.0.1:55594->127.0.0.1:53758: wsarecv: An established connection was aborted by the software in your host machine.
+2026/02/28 00:09:25 http: TLS handshake error from 127.0.0.1:54883: read tcp 127.0.0.1:55594->127.0.0.1:54883: wsarecv: An established connection was aborted by the software in your host machine.
+2026/02/28 00:09:25 http: TLS handshake error from 127.0.0.1:50565: read tcp 127.0.0.1:55594->127.0.0.1:50565: wsarecv: An established connection was aborted by the software in your host machine.
+E0228 00:09:26.948525 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:09:26.954779 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:09:27.362665 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:09:27.742860 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:10:22.378878 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:11:22.384415 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:12:22.387941 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:13:22.396241 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:14:22.403181 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:15:22.406844 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:16:22.412052 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:17:22.423241 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:18:22.429833 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:19:22.443195 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:20:22.449079 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:21:22.454212 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:22:22.466108 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:23:22.469252 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:24:22.475159 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:25:22.489291 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:26:22.490945 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:27:22.508707 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:28:22.510781 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:29:22.513807 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:30:22.521448 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:31:22.531022 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:32:22.543528 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:33:22.552339 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:34:22.562538 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:35:22.566960 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:36:22.580274 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:37:22.583221 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:38:22.593242 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:39:22.608766 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:40:22.614787 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:41:22.618933 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:42:22.620379 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:43:22.626367 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:44:22.626893 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:45:22.627433 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:46:22.630827 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:47:22.641805 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:48:22.649368 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:49:22.665134 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:50:22.668846 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:51:22.676594 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:52:22.687278 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:53:22.698723 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:54:22.704786 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:55:22.719202 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:56:22.728214 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:57:22.743727 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:58:22.745124 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 00:59:22.753642 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:00:22.766278 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:01:22.775766 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:02:22.781275 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:03:22.798244 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:04:22.807505 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:05:22.821497 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:06:22.835854 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:07:22.849014 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:08:22.856520 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:09:22.857504 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:09:23.481466 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:09:23.483055 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:09:24.070144 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:09:24.071732 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:10:22.866750 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:11:22.870404 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:12:22.880437 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:13:22.891232 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:14:22.899779 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:15:22.917665 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:16:22.927182 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:17:22.935119 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:18:22.947718 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:19:22.957306 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:20:22.960930 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:21:22.977047 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:22:22.980446 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:23:22.991480 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:24:22.999537 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:25:23.007984 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:26:23.021987 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:27:23.026916 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:28:23.038377 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:29:23.040509 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:30:23.043928 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:31:23.048782 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:32:23.056489 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:33:23.060022 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:34:23.062114 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:35:23.068791 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:36:23.078490 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:37:23.094797 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:38:23.093150 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:39:23.096876 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:40:23.107670 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:41:23.109227 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:42:23.110551 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:43:23.120212 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:44:23.124428 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:45:23.140871 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:46:23.150574 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:47:23.149840 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:48:23.161829 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:49:23.174510 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:50:23.181343 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:51:23.192422 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:52:23.205343 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:53:23.214867 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:54:23.225762 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:55:23.232703 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:56:23.236436 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:57:23.240146 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:58:23.250763 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 01:59:23.252643 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:00:23.266811 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:01:23.269741 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:02:23.272942 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:10:54.257586 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:10:55.771989 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:10:55.773508 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:10:56.749120 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:10:56.754871 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:11:54.232727 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:12:54.257667 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:13:54.252975 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:14:54.257747 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:15:54.293066 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:16:54.293446 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:17:54.287069 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:18:54.290453 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:19:54.302376 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:20:54.315460 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:21:54.328413 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:22:54.331944 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:23:54.331122 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:24:54.340327 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:25:54.348587 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:26:54.350767 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:27:54.363753 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:28:54.378666 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:29:54.378883 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:30:54.383034 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:31:54.395690 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:32:54.407417 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:33:54.415726 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:34:54.425940 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:35:54.433786 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:36:54.443942 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:37:54.444728 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:38:54.461452 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 02:39:54.466660 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:05:52.002173 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:05:53.292112 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:05:53.294138 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:05:53.297298 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:05:53.311940 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:06:50.419051 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:07:50.425296 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:08:50.436449 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:09:50.446605 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:10:50.454518 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:11:50.461909 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:12:50.461337 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:13:50.475807 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:14:50.478704 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:15:50.487522 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:16:50.494757 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:17:50.508389 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:18:50.522029 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:19:50.530735 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:20:50.536466 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:21:50.547678 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:22:50.561157 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:23:50.567075 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:24:50.577810 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:25:50.584143 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:26:50.596773 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:27:50.606742 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:28:50.611719 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:29:50.626936 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:30:50.634030 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:31:50.637687 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:32:50.638555 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:33:50.652069 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 07:34:50.653627 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:36:44.754128 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:36:48.109932 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:36:48.110944 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:36:48.116606 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:36:48.131329 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:37:42.518218 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:38:42.516637 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:39:42.526577 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:40:42.533729 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:41:42.553784 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:42:42.538189 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:43:42.539784 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:44:42.543634 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:45:42.549138 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:46:42.552224 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:47:42.553967 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:48:42.564278 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+I0228 11:48:52.786071 120472 http_helpers.go:166] Failed to make code assist backend request (fetchUserInfo): {
+  "error": {
+    "code": 503,
+    "message": "The service is currently unavailable.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+W0228 11:48:52.790046 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: failed to make code assist backend request
+W0228 11:48:52.790046 120472 log_context.go:115] Failed to refresh cache in background: failed to make code assist backend request
+E0228 11:49:42.578309 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:50:42.586866 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:51:42.592811 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:52:42.594450 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:53:42.601864 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:54:42.611691 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:55:42.611307 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:56:42.616250 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:57:42.618523 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:58:42.627077 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 11:59:42.640315 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:00:42.652610 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:01:42.661178 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:02:42.674235 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:03:42.679809 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:04:42.693277 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:05:42.702326 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:06:42.706212 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:07:42.710354 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:08:42.713565 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:09:42.722684 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:10:42.723514 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:11:42.727680 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:12:42.730120 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:13:42.742515 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:14:42.748969 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:15:42.760971 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:16:42.771583 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:17:42.773796 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:18:42.779298 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:19:42.785706 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:20:42.793668 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:21:42.799391 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:22:42.804830 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:23:42.810625 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:24:42.815821 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:25:42.822674 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:26:42.828893 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:27:42.837753 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:28:42.845375 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:29:42.848349 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:30:42.856589 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:31:42.870835 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:32:42.878296 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:33:42.891613 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:34:42.904687 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:35:42.917515 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:36:42.320027 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:36:43.493675 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:36:43.499833 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:36:43.499833 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:36:43.500365 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:37:42.921018 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:38:42.925866 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:39:42.934255 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:40:42.946122 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:41:42.956019 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:42:42.966894 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:43:42.971793 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:44:42.972056 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:45:42.979527 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:46:42.990103 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:47:42.992811 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:48:42.998376 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:49:43.011267 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:50:43.016988 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:51:43.019833 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:52:43.029856 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:53:43.044278 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:54:43.056542 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:55:43.063900 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:56:43.063980 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:57:43.078583 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:58:43.082008 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 12:59:43.082290 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:00:43.084280 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:01:43.097368 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:02:43.101717 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:03:43.108502 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:04:43.107022 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:05:43.123636 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:06:43.128783 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:07:43.138591 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:08:43.146020 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:09:43.155312 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:10:43.159462 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:11:43.176030 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:12:43.182686 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:13:43.183606 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:14:43.193903 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:15:43.207459 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:16:43.219617 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:17:43.231014 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:18:43.239002 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:19:43.246321 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:20:43.257285 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:21:43.274671 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:22:43.270272 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:23:43.283548 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:24:43.285052 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:25:43.296056 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:26:43.303735 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:27:43.306912 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:28:43.313304 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:29:43.320493 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:30:43.328222 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:31:42.463842 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:31:42.467376 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:31:43.163763 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:31:43.166282 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:31:43.335650 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:32:43.340577 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:33:43.350718 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:34:43.358121 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:35:43.367225 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:36:43.377115 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+I0228 13:36:43.553296 120472 http_helpers.go:166] Failed to make code assist backend request (fetchUserInfo): {
+  "error": {
+    "code": 429,
+    "message": "Resource has been exhausted (e.g. check quota).",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+W0228 13:36:43.554381 120472 log_context.go:115] Cache(userInfo): Singleflight refresh failed: failed to make code assist backend request
+W0228 13:36:43.554381 120472 log_context.go:115] Failed to refresh cache in background: failed to make code assist backend request
+W0228 13:36:43.554381 120472 log_context.go:115] Failed to refresh cache in background: failed to make code assist backend request
+E0228 13:37:43.611413 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:38:43.392777 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:39:43.407094 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:40:43.414201 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:41:43.429965 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:42:43.441183 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:43:43.444924 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:44:43.455304 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:45:43.468576 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:46:43.471781 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:47:43.477225 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:48:43.487828 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:49:43.494113 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:50:43.502319 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:51:43.508660 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:52:43.514101 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:53:43.525065 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:54:43.537918 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:55:43.544015 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:56:43.550705 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:57:43.563079 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:58:43.564335 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 13:59:43.578568 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:00:43.588443 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:01:43.597948 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:02:43.610201 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:03:43.617834 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:04:43.623666 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:05:43.637139 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:06:43.650006 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:07:43.658481 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:08:43.667522 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:09:43.681176 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:10:43.683135 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:11:43.693844 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:12:43.693946 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:13:43.703523 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:14:43.714780 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:15:43.723199 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:16:43.727091 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:17:43.734169 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:18:43.751416 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:19:43.764574 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:20:43.777679 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:21:43.779282 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:22:43.783531 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:23:43.792886 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:24:43.799313 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:25:43.810186 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:26:42.588588 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:26:42.587572 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:26:43.292958 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:26:43.311240 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:26:43.815144 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:27:43.830375 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:28:43.841178 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:29:43.852075 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:30:43.859100 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:31:43.870376 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:32:43.886817 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:33:43.886515 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:34:43.891849 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:35:43.896739 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:36:43.901822 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:37:43.905070 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:38:43.912734 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:39:43.930741 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:40:43.940405 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:41:43.941625 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:42:43.954457 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:43:43.969758 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:44:43.983970 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:45:43.995865 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:46:43.998770 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:47:44.010302 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:48:44.014179 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:49:44.026937 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:50:44.035387 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:51:44.034659 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:52:44.049427 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:53:44.061809 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:54:44.078244 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:55:44.086437 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:56:44.101322 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:57:44.111660 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:58:44.116568 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 14:59:44.126992 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:00:44.128157 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:01:37.177931 120472 log.go:380] failed to check terminal shell support: CheckTerminalShellSupport: unimplemented
+I0228 15:01:38.644812 120472 planner_generator.go:288] Requesting planner with 8 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:01:40.407740 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8d008c30d62ec07a
+I0228 15:01:43.811922 120472 planner_generator.go:288] Requesting planner with 11 chat messages at model retry attempt 1 and API retry attempt 1
+E0228 15:01:44.137969 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+I0228 15:01:44.940461 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3fb3fd469643bebe
+I0228 15:01:45.339124 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd26d29b642746621
+I0228 15:01:52.092775 120472 planner_generator.go:288] Requesting planner with 24 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:01:55.384404 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x47e07577a2492395
+W0228 15:02:03.218116 120472 browser_subagent_handler.go:174] Failed to launch browser and/or initialize extension: local chrome mode is only supported on Linux
+E0228 15:02:03.218116 120472 log.go:380] failed to start browser recording: browser state has not been initialized
+I0228 15:02:03.220730 120472 client.go:56] CEL: Sending error - type=BROWSER_RECORDING_START_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+E0228 15:02:03.247065 120472 log.go:380] failed DOM for browser ephemeral message: browser state has not been initialized
+E0228 15:02:03.247065 120472 log.go:380] failed page view for browser ephemeral message: browser state has not been initialized
+I0228 15:02:03.249692 120472 planner_generator.go:288] Requesting planner with 2 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:02:05.668371 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd210dfd803ce3aea
+E0228 15:02:10.317114 120472 log.go:380] failed DOM for browser ephemeral message: browser state has not been initialized
+E0228 15:02:10.317683 120472 log.go:380] failed page view for browser ephemeral message: browser state has not been initialized
+I0228 15:02:10.319282 120472 planner_generator.go:288] Requesting planner with 4 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:02:13.961799 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x429dba86eff089af
+E0228 15:02:15.658444 120472 log.go:380] error executing cascade step: CORTEX_STEP_TYPE_CODE_ACTION: Could not successfully apply any edits. Please review the file and try smaller edits that you are more confident about.: chunk 0: cannot have nonempty target content in empty file
+E0228 15:02:15.658967 120472 log.go:380] failed DOM for browser ephemeral message: browser state has not been initialized
+E0228 15:02:15.658967 120472 log.go:380] failed page view for browser ephemeral message: browser state has not been initialized
+I0228 15:02:15.660521 120472 planner_generator.go:288] Requesting planner with 6 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:02:18.228990 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2d988f7c4c05743f
+I0228 15:02:20.004965 120472 operator.go:886] Updating actuation overlay for page 
+E0228 15:02:20.004965 120472 log.go:380] error executing cascade step: CORTEX_STEP_TYPE_OPEN_BROWSER_URL: failed to open URL in Antigravity Browser. DO NOT try alternative ways of opening the page. If this tool has failed multiple times, end the task, and state that the open_browser_url tool failed with the following error: local chrome mode is only supported on Linux
+E0228 15:02:20.005508 120472 log.go:380] failed DOM for browser ephemeral message: browser state has not been initialized
+E0228 15:02:20.005508 120472 log.go:380] failed page view for browser ephemeral message: browser state has not been initialized
+I0228 15:02:20.007599 120472 planner_generator.go:288] Requesting planner with 8 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:02:22.521248 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8a852b9fd707c224
+I0228 15:02:23.606303 120472 operator.go:886] Updating actuation overlay for page 
+E0228 15:02:23.606833 120472 log.go:380] failed DOM for browser ephemeral message: browser state has not been initialized
+E0228 15:02:23.606833 120472 log.go:380] failed page view for browser ephemeral message: browser state has not been initialized
+I0228 15:02:23.608933 120472 planner_generator.go:288] Requesting planner with 10 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:02:26.094016 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x648e711023e973a8
+I0228 15:02:28.252390 120472 operator.go:886] Updating actuation overlay for page 
+E0228 15:02:28.252390 120472 log.go:380] error executing cascade step: CORTEX_STEP_TYPE_OPEN_BROWSER_URL: failed to open URL in Antigravity Browser. DO NOT try alternative ways of opening the page. If this tool has failed multiple times, end the task, and state that the open_browser_url tool failed with the following error: local chrome mode is only supported on Linux
+E0228 15:02:28.254561 120472 log.go:380] failed DOM for browser ephemeral message: browser state has not been initialized
+E0228 15:02:28.254561 120472 log.go:380] failed page view for browser ephemeral message: browser state has not been initialized
+I0228 15:02:28.256658 120472 planner_generator.go:288] Requesting planner with 12 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:02:30.651708 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa0d5f49d6ac2f7b
+E0228 15:02:35.320692 120472 log.go:380] failed page view for browser ephemeral message: browser state has not been initialized
+E0228 15:02:35.320692 120472 log.go:380] failed DOM for browser ephemeral message: browser state has not been initialized
+I0228 15:02:35.323391 120472 planner_generator.go:288] Requesting planner with 14 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:02:37.815007 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc3b97842c12454e0
+E0228 15:02:42.115772 120472 log.go:380] failed to get last actuated page: browser state has not been initialized
+E0228 15:02:42.115772 120472 log.go:380] failed to remove actuation overlay: browser state has not been initialized
+E0228 15:02:43.116465 120472 log.go:380] failed to stop browser recording: browser state has not been initialized
+I0228 15:02:43.116465 120472 client.go:56] CEL: Sending error - type=BROWSER_RECORDING_STOP_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0228 15:02:43.128801 120472 planner_generator.go:288] Requesting planner with 26 chat messages at model retry attempt 1 and API retry attempt 1
+E0228 15:02:44.146059 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+I0228 15:02:45.241571 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe1b819161adc417e
+I0228 15:02:56.786594 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:generateContent Trace: 0x92e7101e8f4c88a1
+I0228 15:03:02.184647 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:generateContent Trace: 0x570064b488dfd523
+I0228 15:03:16.185476 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:generateContent Trace: 0xe28822214d82c3ea
+I0228 15:03:16.206528 120472 planner_generator.go:288] Requesting planner with 30 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:03:18.506337 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfb1195e54ed2d531
+E0228 15:03:44.146184 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:03:51.975716 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SmartOpenBrowser (unknown): Failed to smart open browser: local chrome mode is only supported on Linux
+E0228 15:03:52.997744 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SmartOpenBrowser (unknown): Failed to smart open browser: local chrome mode is only supported on Linux
+E0228 15:03:55.302984 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SmartOpenBrowser (unknown): Failed to smart open browser: local chrome mode is only supported on Linux
+E0228 15:03:55.509572 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SmartOpenBrowser (unknown): Failed to smart open browser: local chrome mode is only supported on Linux
+E0228 15:03:57.589980 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SmartOpenBrowser (unknown): Failed to smart open browser: local chrome mode is only supported on Linux
+E0228 15:03:58.144714 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SmartOpenBrowser (unknown): Failed to smart open browser: local chrome mode is only supported on Linux
+E0228 15:04:44.154503 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:05:44.171801 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:06:44.182831 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:07:44.196200 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:08:44.217359 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:09:44.210790 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:10:44.224535 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:10:53.331532 120472 log.go:380] failed to check terminal shell support: CheckTerminalShellSupport: unimplemented
+I0228 15:10:53.364905 120472 planner_generator.go:288] Requesting planner with 33 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:10:57.204866 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8f8563591af13ee9
+I0228 15:10:58.061305 120472 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0228 15:10:58.204439 120472 planner_generator.go:209] Model output error: artifact metadata is required when IsArtifact is true
+E0228 15:10:58.204439 120472 log.go:380] artifact metadata is required when IsArtifact is true
+I0228 15:10:58.212135 120472 planner_generator.go:288] Requesting planner with 36 chat messages at model retry attempt 2 and API retry attempt 1
+I0228 15:11:03.289192 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8c1c334a7729ee77
+I0228 15:11:08.287513 120472 planner_generator.go:288] Requesting planner with 37 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:11:10.718557 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9522747a21135384
+I0228 15:11:14.122117 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:generateContent Trace: 0x5d3ecaf2d7be972
+I0228 15:11:14.133313 120472 planner_generator.go:288] Requesting planner with 39 chat messages at model retry attempt 1 and API retry attempt 1
+I0228 15:11:16.593594 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6282e4540ff98a47
+I0228 15:11:18.124930 120472 client.go:56] CEL: Sending error - type=LS_ERROR ideName=antigravity appName=antigravity_desktop version=1.19.4
+I0228 15:11:18.138637 120472 planner_generator.go:209] Model output error: argument BlockedOnUser not found
+E0228 15:11:18.138637 120472 log.go:380] argument BlockedOnUser not found
+I0228 15:11:18.156477 120472 planner_generator.go:288] Requesting planner with 43 chat messages at model retry attempt 2 and API retry attempt 1
+I0228 15:11:20.664269 120472 http_helpers.go:123] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xed9021bf5426dab4
+E0228 15:11:44.238504 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:12:44.250870 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:13:44.253236 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:14:44.253692 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:15:44.266477 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:16:44.271274 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:17:44.285775 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:18:44.300486 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:19:44.315193 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:20:44.321794 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:21:42.732181 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:21:42.732702 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:21:43.220462 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:21:43.221146 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:21:44.326929 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:22:44.341793 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:23:44.353057 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:24:44.364835 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:25:44.368527 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:26:44.376225 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:27:44.387563 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:28:44.400559 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:29:44.414917 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:30:44.425245 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:31:44.431167 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:32:44.437171 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:33:44.446262 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:34:44.446829 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:35:44.449211 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:36:44.457298 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:37:44.463978 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:38:44.463751 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:39:44.477812 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:40:44.481566 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:41:44.486588 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:42:44.498909 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:43:44.511869 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:44:44.522056 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:45:44.527682 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:46:44.530133 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:47:44.540922 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:48:44.550823 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:49:44.557021 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:50:44.574645 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:51:44.580303 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:52:44.590236 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:53:44.596097 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:54:44.605659 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:55:44.621588 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:56:44.634571 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:57:44.640965 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:58:44.650846 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 15:59:44.651982 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:00:44.668089 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:01:44.667525 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:02:44.681370 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:03:44.684290 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:04:44.694788 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:05:44.698824 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:06:44.709923 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:07:44.718292 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:08:44.726966 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:09:44.732138 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:10:44.742169 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:11:44.745790 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:12:44.748732 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:13:44.757285 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:14:44.770548 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:15:44.782100 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:16:42.841067 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:16:42.844317 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:16:43.609995 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:16:43.611062 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:16:44.783304 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:17:44.795162 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:18:44.809272 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:19:44.809645 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:20:44.812291 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:21:44.816518 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:22:44.827821 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:23:44.840286 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:24:44.850734 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:25:44.861966 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:26:44.865668 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:27:44.868013 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:28:44.876144 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:29:44.891769 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:30:44.896011 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:31:44.896263 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:32:44.910068 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:33:44.917437 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:34:44.931338 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:35:44.936049 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:36:44.943299 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:37:41.701538 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:38:41.712254 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:39:41.722112 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:40:41.736632 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:41:41.738157 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:42:41.746387 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:43:41.750873 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:44:41.761917 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:45:41.764107 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:46:41.777997 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:47:41.784738 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:48:41.797857 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:49:41.806512 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:50:41.814425 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:51:41.817257 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:52:41.827348 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:53:41.834960 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:54:41.836875 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:55:41.849309 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:56:41.855278 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:57:41.868689 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:58:41.868849 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 16:59:41.873896 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:00:41.883165 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:01:41.884316 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:02:41.891350 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:03:41.891242 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:04:41.894871 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:05:41.903304 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:06:41.915136 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:07:41.918569 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:08:41.918850 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:09:41.930505 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:10:41.938650 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:11:41.949595 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:12:41.951679 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:13:41.962104 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:14:41.965542 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:15:41.972220 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:16:39.821666 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:16:39.822198 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:16:40.384177 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:16:40.394359 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:16:41.981326 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:17:41.983480 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:18:41.995389 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:19:42.006595 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:20:42.008961 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:21:42.025856 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:22:42.032519 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:23:42.041473 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:24:42.044161 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:25:42.063714 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:26:42.064613 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:27:42.071107 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:28:42.077169 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:29:42.090286 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:30:42.092615 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:31:42.107203 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:32:42.112248 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:33:42.125916 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:34:42.138223 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:35:42.144043 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:36:42.154903 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:37:42.167876 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:38:42.179905 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:39:42.181853 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:40:42.190368 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:41:42.193704 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:42:42.194271 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:43:42.205459 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:44:42.202414 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:45:42.212100 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:46:42.226783 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:47:42.238538 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:48:42.250907 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:49:42.255674 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:50:42.258852 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:51:42.267515 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:52:42.279155 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:53:42.293269 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:54:42.302186 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:55:42.311610 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:56:42.325187 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:57:42.336116 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:58:42.337873 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 17:59:42.346061 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:00:42.347228 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:01:42.350914 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:02:42.350989 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:03:42.365214 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:04:42.373247 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:05:42.383726 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:06:42.386267 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:07:42.397949 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:08:42.406169 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:09:42.415030 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:10:42.425977 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:11:39.793367 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:11:39.799552 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:11:40.360755 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:11:40.367300 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:11:42.426556 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:12:42.441997 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:13:42.454868 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:14:42.468596 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:15:42.481821 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:16:42.491476 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:17:42.491972 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:18:42.506605 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:19:42.521004 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:20:42.531911 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:21:42.546336 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:22:42.561212 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:23:42.567499 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:24:42.575321 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:25:42.578169 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:26:42.590399 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:27:42.604757 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:28:42.612651 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:29:42.617684 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:30:42.624345 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:31:42.634961 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:32:42.646499 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:33:42.656771 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:34:42.671283 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:35:42.668806 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:36:42.676417 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:37:42.689288 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:38:42.702742 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:39:42.710347 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:40:42.711923 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:41:42.716700 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:42:42.720764 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:43:42.727240 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:44:42.741476 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:45:42.754041 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:46:42.770081 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:47:42.776158 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:48:42.793030 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:49:42.799903 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:50:42.811127 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:51:42.815159 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:52:42.817182 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:53:42.815838 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:54:42.834303 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:55:42.828111 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:56:42.827168 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:57:42.830680 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:58:42.840048 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 18:59:42.843700 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:00:42.848334 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:01:42.854731 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:02:42.879812 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:03:42.879599 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:04:42.883671 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:05:42.889296 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:06:39.798692 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:06:40.458068 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:06:40.458596 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:06:40.460654 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:06:42.897707 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:07:42.915978 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:08:42.900173 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:09:42.908911 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:10:42.922466 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:11:42.926934 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:12:42.943998 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:13:42.946404 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:14:42.957844 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:15:42.963921 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:16:42.962724 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:17:42.963509 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+E0228 19:18:42.973922 120472 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SendActionToChatPanel (unknown): can't send message because channel is full
+I0228 19:18:51.922280 120472 client.go:416] UnifiedStateSyncClient disconnected.

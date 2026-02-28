@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google AI 学生アンバサダー勉強会 - Antigravity解体新書</title>
+    <!-- Reveal.js (HTMLプレゼンテーションフレームワーク) をCDNから読み込み -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/moon.min.css" id="theme">
+
+    <style>
+        /* ちょっとGoogleライクなカラーアクセントやカスタムスタイル */
+        .reveal h1, .reveal h2, .reveal h3 {
+            font-family: 'Google Sans', 'Roboto', sans-serif;
+            text-transform: none; /* 大文字化を解除 */
+        }
+        .highlight-blue { color: #4285F4; }
+        .highlight-red { color: #EA4335; }
+        .highlight-yellow { color: #FBBC05; }
+        .highlight-green { color: #34A853; }
+        .code-box {
+            background-color: #282c34;
+            color: #abb2bf;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.6em;
+            text-align: left;
+        }
+        .avatar {
+            width: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- タイトルスライド -->
+            <section>
+                <h2>Chatから <span class="highlight-blue">Agent</span> へ</h2>
+                <h3>自律型コーディングAI<br>「Antigravity」解体新書</h3>
+                <p>
+                    <small>Google AI 学生アンバサダー 勉強会</small>
+                </p>
+            </section>
+
+            <!-- アジェンダ -->
+            <section>
+                <h2>📝 今日のアジェンダ</h2>
+                <ul>
+                    <li>1. <span class="highlight-yellow">Intro:</span> なぜ今「Agent」なのか？</li>
+                    <li>2. <span class="highlight-red">Demo:</span> ライブデモ（ココがメイン！）</li>
+                    <li>3. <span class="highlight-green">Tech:</span> 裏側のアーキテクチャ推測</li>
+                    <li>4. <span class="highlight-blue">Discuss:</span> 僕らはどう生き抜くか？</li>
+                </ul>
+            </section>
+
+            <!-- 1. Intro -->
+            <section>
+                <section>
+                    <h2>1. Intro: なぜ今「Agent」？</h2>
+                    <p>AIの進化フェーズ</p>
+                </section>
+                <section>
+                    <h3>AIは「アシスタント」から「同僚」へ</h3>
+                    <div style="display: flex; justify-content: space-around; font-size: 0.8em; margin-top: 40px;">
+                        <div style="width: 30%;">
+                            <h4 class="highlight-blue">Chat型</h4>
+                            <p>指示に答える</p>
+                            <small>(ChatGPT, 当初のGemini)</small>
+                        </div>
+                        <div style="width: 30%;">
+                            <h4 class="highlight-green">Copilot型</h4>
+                            <p>横でソースを補完</p>
+                            <small>(GitHub Copilot)</small>
+                        </div>
+                        <div style="width: 30%;">
+                            <h4 class="highlight-red">Agent型 🚀</h4>
+                            <p>自律的に計画・実行</p>
+                            <small>(★Antigravity)</small>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    <h3>Agent型の特徴 (自律性)</h3>
+                    <ul>
+                        <li>🎯 <b>Plan:</b> ざっくりな指示からタスクを分解</li>
+                        <li>🛠️ <b>Action:</b> ターミナル操作、ファイル作成</li>
+                        <li>👀 <b>Observation:</b> エラーが出たら自分でログを読んで直す(Self-Healing)</li>
+                    </ul>
+                </section>
+            </section>
+
+            <!-- 2. Memo -->
+            <section>
+                <section data-background-color="#EA4335">
+                    <h2 style="color: white;">2. 👩‍💻 ライブデモ・タイム</h2>
+                    <p style="color: white;">Antigravityの実力をお見せします</p>
+                </section>
+                <section>
+                    <h3>見どころポイント👀</h3>
+                    <ol>
+                        <li>人間がコマンドを打たない（AIが叩く）</li>
+                        <li>ファイル間をまたいだ修正</li>
+                        <li><b>エラーが出たときの「自己修復能力」</b></li>
+                    </ol>
+                    <p><small>※VS Codeの画面に切り替えます</small></p>
+                </section>
+            </section>
+
+            <!-- 3. Tech -->
+            <section>
+                <section>
+                    <h2>3. 裏側で何が起きているのか？</h2>
+                    <p>単なる「魔法」ではない</p>
+                </section>
+                <section>
+                    <h3>ReAct (Reasoning and Acting)</h3>
+                    <div class="code-box">
+User: "Reactアプリを作って"
+----------------------------------------
+Thought: まずはViteでプロジェクトを初期化しよう。
+Action: run_command("npm create vite...")
+Observation: (ターミナルの出力: Success!)
+Thought: 次に必要なライブラリを入れよう...
+                    </div>
+                    <p><small>この高速なループが「自律性」を生み出している</small></p>
+                </section>
+                <section>
+                    <h3>Multi-Agent System?</h3>
+                    <p>「コーディングするAI」<br>＋<br>「ブラウザを開いてUIを確認するAI」</p>
+                    <p>👉 複数の特化型サブエージェントが協調している（と推測される）</p>
+                </section>
+            </section>
+
+            <!-- 4. Discuss -->
+            <section>
+                <section>
+                    <h2>4. ディスカッション 🗣️</h2>
+                    <p>ソフトウェアエンジニアの未来像</p>
+                </section>
+                <section>
+                    <h3>テーマ A</h3>
+                    <p>「AIがコードを書くなら、人間の価値はどこにシフトする？」</p>
+                    <ul>
+                        <li>コーダー（作業者）は不要になる？</li>
+                        <li>要件定義？アーキテクチャ設計？</li>
+                        <li>コードレビュー能力の重要性</li>
+                    </ul>
+                </section>
+                <section>
+                    <h3>テーマ B</h3>
+                    <p>「学生プログラマに、今何を学べと伝えるべきか？」</p>
+                    <ul>
+                        <li>文法暗記の価値下落</li>
+                        <li>どんな学習曲線を描くのが正解か？</li>
+                    </ul>
+                </section>
+            </section>
+
+            <!-- Closing -->
+            <section>
+                <h2>まとめ</h2>
+                <h3 class="highlight-blue">Dev Experienceの最前線へ</h3>
+                <p>AIは「ただの便利な道具」から<br>「自律的なチームメンバー」へ。</p>
+                <p>アンバサダーとして、この波乗りこなしましょう！</p>
+                <br>
+                <p>Thank you!</p>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Reveal.js Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script>
+        // Reveal.jsの初期化
+        Reveal.initialize({
+            hash: true, // URLのハッシュでスライド位置を記憶
+            slideNumber: 'c/t', // スライド番号を表示
+            transition: 'slide', // スライドトランジション（none/fade/slide/convex/concave/zoom）
+        });
+    </script>
+</body>
+</html>

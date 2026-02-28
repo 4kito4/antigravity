@@ -1,0 +1,1 @@
+-すべて日本語をつかってください-2(file:///c:/Users/haseg/.gemini/GEMINI.md
